@@ -1,0 +1,22 @@
+Binary Search Tree allows efficient insertion and lookup operations
+AVL Tree is a self balancing Binary Search Tree
+Red Black Tree provides approximate balancing with fewer rotations
+HashMap stores key value pairs without maintaining any order
+TreeMap stores keys in sorted order using a Red Black Tree internally
+Difference between HashMap and TreeMap lies in ordering and performance
+Sliding Window technique is used to optimize subarray problems
+Two Pointer approach works well with sorted arrays
+Binary Search Tree rotations are used to maintain balance
+AVL Tree performs rotations more frequently than Red Black Tree
+Dynamic Programming is useful for overlapping subproblems
+Greedy algorithms make locally optimal choices
+Time complexity of Binary Search Tree operations depends on height
+Red Black Tree guarantees O(log n) height
+HashMap provides O(1) average time complexity for get and put
+Tree traversal methods include inorder preorder and postorder
+Binary Search Tree inorder traversal gives sorted order
+AVL Tree is stricter than Red Black Tree in balancing
+Graphs can be represented using adjacency list or matrix
+Breadth First Search uses a queue data structure
+Depth First Search uses recursion or a stack
+Binary Search Tree search operation compares keys recursively
